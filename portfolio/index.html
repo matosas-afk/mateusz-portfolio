@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<title>Mateusz · Portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+
+  :root {
+    --bg: #fafaf9;
+    --card: #ffffff;
+    --border: #e7e5e4;
+    --text: #18181b;
+    --text-muted: #57534e;
+    --green: #16a34a;
+    --amber: #ea580c;
+  }
+
+  html, body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: 'Inter', -apple-system, system-ui, sans-serif;
+    line-height: 1.5;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  body {
+    min-height: 100vh;
+    padding-bottom: env(safe-area-inset-bottom);
+  }
+
+  .container {
+    max-width: 480px;
+    margin: 0 auto;
+    padding: 24px 20px 40px;
+  }
+
+  header {
+    margin-bottom: 32px;
+  }
+
+  h1 {
+    font-size: 28px;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    margin-bottom: 8px;
+  }
+
+  .subtitle {
+    color: var(--text-muted);
+    font-size: 15px;
+  }
+
+  .projects {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+  }
+
+  .project {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 20px;
+  }
+
+  .project-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    margin-bottom: 14px;
+  }
+
+  .project-name {
+    font-size: 17px;
+    font-weight: 600;
+    letter-spacing: -0.01em;
+    line-height: 1.3;
+  }
+
+  .badge {
+    flex-shrink: 0;
+    font-size: 11px;
+    font-weight: 600;
+    padding: 4px 10px;
+    border-radius: 100px;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+  }
+
+  .badge.live {
+    background: #dcfce7;
+    color: var(--green);
+  }
+
+  .badge.wip {
+    background: #ffedd5;
+    color: var(--amber);
+  }
+
+  .project-desc {
+    color: var(--text-muted);
+    font-size: 14.5px;
+    line-height: 1.55;
+    margin-bottom: 16px;
+  }
+
+  .detail {
+    padding-top: 14px;
+    border-top: 1px solid var(--border);
+    margin-top: 4px;
+  }
+
+  .detail + .detail {
+    margin-top: 12px;
+    padding-top: 12px;
+  }
+
+  .detail-label {
+    font-size: 11px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: var(--text);
+    margin-bottom: 6px;
+  }
+
+  .detail-text {
+    color: var(--text-muted);
+    font-size: 14px;
+    line-height: 1.55;
+  }
+
+  .summary {
+    margin-top: 32px;
+    padding: 20px;
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+  }
+
+  .summary-stats {
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+  }
+
+  .stat {
+    flex: 1;
+    text-align: center;
+  }
+
+  .stat-num {
+    font-size: 28px;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    line-height: 1;
+    margin-bottom: 4px;
+  }
+
+  .stat-num.green { color: var(--green); }
+  .stat-num.amber { color: var(--amber); }
+
+  .stat-label {
+    font-size: 12px;
+    color: var(--text-muted);
+    font-weight: 500;
+  }
+
+  .project-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    margin-top: 14px;
+    padding: 10px 14px;
+    background: var(--text);
+    color: var(--bg);
+    border-radius: 10px;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: -0.01em;
+    transition: opacity 0.2s ease;
+  }
+
+  .project-link:active {
+    opacity: 0.7;
+  }
+
+  .project-link svg {
+    width: 14px;
+    height: 14px;
+  }
+</style>
+</head>
+<body>
+
+<div class="container">
+
+  <header>
+    <h1>Mateusz — Portfolio</h1>
+    <p class="subtitle">Strony, automatyzacje i AI dla małych firm.</p>
+  </header>
+
+  <div class="projects">
+
+    <article class="project">
+      <div class="project-header">
+        <h2 class="project-name">Strona dla kawiarni Kawałek</h2>
+        <span class="badge live">Działa</span>
+      </div>
+      <p class="project-desc">Strona wizytówka dla nowo otwartej kawiarni na ulicy Mareckiej.</p>
+      <div class="detail">
+        <div class="detail-label">Jaki problem rozwiązuje</div>
+        <div class="detail-text">Wizytówka w Google Maps to za mało, żeby pokazać klimat miejsca. Nowa kawiarnia potrzebowała własnej strony, na której można pokazać atmosferę, zdjęcia i charakter lokalu — a nie tylko adres na mapie.</div>
+      </div>
+      <div class="detail">
+        <div class="detail-label">Jak to działa</div>
+        <div class="detail-text">Strona pokazuje godziny otwarcia, adres, zdjęcia przykładowych ciast i ogólny zarys oferty. Menu jest opisane ogólnie, bo produkty się rotują — wchodzą nowe smaki, więc strona nie wymaga ciągłej aktualizacji.</div>
+      </div>
+      <a href="https://kawiarnia-kawalek.vercel.app" target="_blank" rel="noopener" class="project-link">
+        Zobacz stronę na żywo
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M17 7H8M17 7V16"/></svg>
+      </a>
+    </article>
+
+    <article class="project">
+      <div class="project-header">
+        <h2 class="project-name">Codzienny brief AI</h2>
+        <span class="badge live">Działa</span>
+      </div>
+      <p class="project-desc">Automatyczny system, który dostarcza najważniejsze wiadomości na Telegramie.</p>
+      <div class="detail">
+        <div class="detail-label">Jaki problem rozwiązuje</div>
+        <div class="detail-text">Przeglądanie internetu w poszukiwaniu ważnych newsów zajmuje codziennie godziny. Łatwo coś przegapić albo zmarnować czas na nieistotne treści.</div>
+      </div>
+      <div class="detail">
+        <div class="detail-label">Jak to działa</div>
+        <div class="detail-text">Każdego ranka system sam zbiera najgorętsze tematy z X i Reddita, sztuczna inteligencja je streszcza i wysyła gotowy brief na Telegrama. Wystarczy 2 minuty żeby być na bieżąco.</div>
+      </div>
+    </article>
+
+    <article class="project">
+      <div class="project-header">
+        <h2 class="project-name">System obsługi leadów</h2>
+        <span class="badge live">Działa</span>
+      </div>
+      <p class="project-desc">Automat, który nie pozwala stracić żadnego nowego klienta.</p>
+      <div class="detail">
+        <div class="detail-label">Jaki problem rozwiązuje</div>
+        <div class="detail-text">Firmy tracą klientów, bo zapytania z formularza przychodzą wieczorem albo w weekend. Zanim ktoś zauważy maila i odpisze, klient idzie do konkurencji.</div>
+      </div>
+      <div class="detail">
+        <div class="detail-label">Jak to działa</div>
+        <div class="detail-text">Klient wypełnia formularz na stronie. System od razu robi trzy rzeczy naraz: zapisuje dane do arkusza, wysyła powiadomienie właścicielowi na Telegrama oraz odpowiada klientowi mailem z potwierdzeniem. Wszystko w kilka sekund, bez udziału człowieka.</div>
+      </div>
+    </article>
+
+    <article class="project">
+      <div class="project-header">
+        <h2 class="project-name">Sortownia maili AI</h2>
+        <span class="badge live">Działa</span>
+      </div>
+      <p class="project-desc">System który sam sortuje skrzynkę mailową firmy.</p>
+      <div class="detail">
+        <div class="detail-label">Jaki problem rozwiązuje</div>
+        <div class="detail-text">W skrzynce z setkami maili łatwo zgubić wiadomość od potencjalnego klienta. Ważne sprawy mieszają się ze zwykłymi pytaniami i reakcja zajmuje dni.</div>
+      </div>
+      <div class="detail">
+        <div class="detail-label">Jak to działa</div>
+        <div class="detail-text">Sztuczna inteligencja czyta każdy nowy mail i rozpoznaje, czy to nowy klient, prośba o pomoc czy coś innego. Każda kategoria trafia do osobnej listy, a o nowych klientach właściciel firmy dostaje natychmiastowe powiadomienie.</div>
+      </div>
+    </article>
+
+    <article class="project">
+      <div class="project-header">
+        <h2 class="project-name">Automatyczny Outreach</h2>
+        <span class="badge wip">W trakcie</span>
+      </div>
+      <p class="project-desc">Pozyskiwanie klientów na autopilocie.</p>
+      <div class="detail">
+        <div class="detail-label">Jaki problem rozwiązuje</div>
+        <div class="detail-text">Ręczne wysyłanie ofert i pamiętanie, do kogo trzeba się odezwać ponownie, zajmuje godziny tygodniowo. Większość firm po prostu zapomina o follow-upie i traci szansę.</div>
+      </div>
+      <div class="detail">
+        <div class="detail-label">Jak to działa</div>
+        <div class="detail-text">System sam wysyła pierwszą wiadomość do potencjalnego klienta. Jeśli nie ma odpowiedzi, grzecznie się przypomina po 3 i 7 dniach. Wszystko według wcześniej ustalonej sekwencji — żaden kontakt się nie gubi.</div>
+      </div>
+    </article>
+
+  </div>
+
+  <div class="summary">
+    <div class="summary-stats">
+      <div class="stat">
+        <div class="stat-num">5</div>
+        <div class="stat-label">Projekty</div>
+      </div>
+      <div class="stat">
+        <div class="stat-num green">4</div>
+        <div class="stat-label">Działają</div>
+      </div>
+      <div class="stat">
+        <div class="stat-num amber">1</div>
+        <div class="stat-label">W trakcie</div>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+</body>
+</html>
